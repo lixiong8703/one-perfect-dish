@@ -1,5 +1,17 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Overview: this program is a single-dish entry. It holds one complete
+// Indonesian recipe as a text constant (ENTRY below: Ayam Betutu, Bali),
+// self-checks that text against the bounty's gate rules, and writes it out
+// verbatim as the deliverable file. The recipe itself is structured as:
+// a serves-4 head line (one whole 1.2kg chicken), the base genep spice
+// paste with amounts, the banana-leaf wrap and tie, then a slow cook
+// (roast 180C for 2.5 hours, or steam 2 hrs then grill 20 min) with a
+// bone-pull doneness cue, finished at the table over steamed rice and
+// sambal matah. Output contract: ENTRY is written unchanged, UTF-8, to
+// "entry.txt" inside the directory named by the MAKEFUN_OUTPUT_DIR
+// environment variable (default "/output"); nothing else is produced.
+
 // The entry: one concrete Indonesian recipe (Ayam Betutu, Bali), picked from
 // 5 complete draft versions scored on the bounty's judge brief in its own
 // order (concrete recipe with amounts + clear steps; authentically Indonesian;
@@ -48,5 +60,7 @@ function verifyEntry(entry: string): void {
 verifyEntry(ENTRY);
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+// The one deliverable path: entry.txt inside the output directory.
+const entryPath = `${outDir}/entry.txt`;
 mkdirSync(outDir, { recursive: true });
-writeFileSync(`${outDir}/entry.txt`, ENTRY, "utf8");
+writeFileSync(entryPath, ENTRY, "utf8");
