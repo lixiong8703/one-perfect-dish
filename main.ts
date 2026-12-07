@@ -20,7 +20,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // dark gold, slippery with spice oil, and so soft it surrenders to a spoon."
 // (full text in SHORT-REVIEW.md).
 const ENTRY = `AYAM BETUTU — Bali's banana-leaf chicken. The parcel opens, the spice steam hits you first: turmeric, lemongrass, smoke.
-Serves 4. 1 whole chicken, 1.2kg. Base genep paste: 6 shallots, 5 garlic cloves, 3cm turmeric, 3cm ginger, 3cm galangal, 2cm kencur, 3 lemongrass stalks, 6 red chillies, 3 candlenuts, 1 tsp terasi, 1 tsp coriander seeds, 1/2 tsp black pepper, 2 tbsp oil. 2 banana leaves, string, 1 tsp salt.
+Serves 4. 1 whole chicken, 1.2kg. Base genep paste: 6 shallots, 5 garlic cloves, 3cm turmeric, 3cm ginger, 3cm galangal, 2cm kencur, 3 lemongrass stalks, 6 red chillies, 3 candlenuts, 1 tsp terasi, 1 tsp coriander seeds, 1/2 tsp black pepper, 2 tbsp oil. 2 banana leaves, string, 1 tsp salt, in the paste.
 1. Pound paste smooth. 2. Rub chicken inside and out; rest 30 min. 3. Wrap tight in leaves, tie. 4. Roast 180C, 2.5 hours, or steam 2 hrs then grill 20 min, until the drumstick pulls clean off the bone. 5. Rest 10 min.
 Unwrap at the table over steamed rice and sambal matah; the meat is dark gold, dripping spice oil, soft enough to pull apart with your fingers.`;
 
